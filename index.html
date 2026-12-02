@@ -2592,7 +2592,7 @@
       localStorage.setItem(sentSheetIdsKey, JSON.stringify(sentIds.slice(-500)));
     }
 
-    const DEFAULT_SHEETS_WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbxiYR36cpNJV-EEB4sNYXVnXBp0qqa9s7ATIGZ0VoHR-sL96nDosns3ZbBPuZ6b38wM/exec';
+    const DEFAULT_SHEETS_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbzjR_ycOD9u6WtHwTyPSEsV61uDyGSS9yo15-bNr4XItaNg0e56MQaA_Srotw-WZAJQ/exec";
 const webhookUrl = ((localStorage.getItem(STORAGE_SHEETS_URL_KEY) || '').trim()) || DEFAULT_SHEETS_WEBHOOK_URL;
 if (!webhookUrl) return;
 
